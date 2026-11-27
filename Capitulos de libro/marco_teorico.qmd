@@ -1,0 +1,142 @@
+---
+title: "Marco teórico"
+---
+
+# 4. Marco teórico
+
+## 4.1. Analfabetismo digital
+
+El analfabetismo digital se refiere a las limitaciones que presentan las personas para acceder y utilizar las tecnologías de la información y la comunicación (TIC). Estas limitaciones pueden dificultar el acceso a información, servicios educativos, trámites institucionales y oportunidades laborales, especialmente en una economía caracterizada por la incorporación creciente de herramientas tecnológicas.
+
+Desde una perspectiva económica, el analfabetismo digital puede representar una desventaja para la población, debido a que numerosas actividades productivas requieren conocimientos relacionados con el manejo de dispositivos electrónicos, plataformas digitales y servicios de internet.
+
+En Ecuador, la medición del analfabetismo digital realizada por el Instituto Nacional de Estadística y Censos (INEC) considera a las personas de 15 a 49 años que cumplen simultáneamente tres condiciones: no tener un teléfono celular activado, no haber utilizado computadora y no haber utilizado internet durante los últimos doce meses, según la metodología tradicional del indicador.
+
+La identificación de estas condiciones permite aproximarse a las limitaciones digitales de la población. Sin embargo, este indicador no mide directamente el nivel de competencias tecnológicas de cada individuo, por lo que su interpretación debe considerar el alcance de las preguntas utilizadas en las encuestas.
+
+## 4.2. Empleo adecuado y exclusión laboral
+
+El empleo adecuado constituye una categoría del mercado laboral que permite identificar a las personas ocupadas que cumplen determinadas condiciones relacionadas con sus ingresos y horas de trabajo.
+
+En Ecuador, el INEC clasifica como personas con empleo adecuado o pleno a aquellas que perciben ingresos laborales iguales o superiores al salario mínimo y trabajan cuarenta horas o más a la semana, así como a quienes trabajan menos de cuarenta horas, perciben ingresos iguales o superiores al salario mínimo y no desean trabajar horas adicionales.
+
+Para efectos de esta investigación, la exclusión del empleo adecuado se entenderá como la proporción de la población económicamente activa que no pertenece a la categoría de empleo adecuado. Esta definición operativa comprende a las personas desempleadas y a quienes se encuentran en otras categorías de empleo.
+
+El indicador puede expresarse mediante:
+
+$$
+EEA_{it}=\left(1-\frac{EA_{it}}{PEA_{it}}\right)\times100
+$$
+
+Donde:
+
+- $EEA_{it}$: tasa de exclusión del empleo adecuado de la provincia $i$ en el año $t$.
+- $EA_{it}$: población con empleo adecuado.
+- $PEA_{it}$: población económicamente activa.
+- $i$: provincia.
+- $t$: año.
+
+Esta expresión permite cuantificar la proporción de la población económicamente activa que no accede a un empleo adecuado. No obstante, no implica que todas las personas comprendidas en esta categoría experimenten las mismas condiciones de exclusión laboral.
+
+## 4.3. Teoría del capital humano
+
+La teoría del capital humano, desarrollada principalmente por Theodore Schultz y Gary Becker, establece que la inversión en educación, formación y adquisición de conocimientos contribuye al incremento de la productividad de los individuos y puede mejorar sus oportunidades dentro del mercado laboral.
+
+Desde esta perspectiva, las habilidades digitales pueden considerarse un componente del capital humano, debido a que permiten desarrollar actividades productivas, acceder a información y adaptarse a las transformaciones tecnológicas de la economía.
+
+La relación entre capital humano y producción puede representarse mediante una función de producción ampliada:
+
+$$
+Y=AK^{\alpha}H^{\beta}L^{\gamma}
+$$
+
+Donde:
+
+- $Y$: nivel de producción.
+- $A$: productividad total de los factores.
+- $K$: capital físico.
+- $H$: capital humano.
+- $L$: factor trabajo.
+- $\alpha$, $\beta$ y $\gamma$: elasticidades de la producción respecto a cada factor.
+
+La incorporación del capital humano permite comprender cómo los conocimientos y habilidades de los trabajadores pueden contribuir al desempeño productivo.
+
+En este sentido, las personas con limitaciones digitales podrían enfrentar mayores dificultades para acceder a determinados puestos de trabajo, especialmente en sectores que requieren el manejo de tecnologías. Sin embargo, las oportunidades laborales también dependen de las características y condiciones de la demanda de trabajo.
+
+## 4.4. Teoría de la brecha digital
+
+La brecha digital hace referencia a las desigualdades existentes entre individuos, grupos sociales y territorios respecto al acceso, utilización y aprovechamiento de las tecnologías de la información y la comunicación.
+
+Esta problemática no se limita a la disponibilidad de dispositivos electrónicos o conexión a internet, sino que también comprende las diferencias en los conocimientos y capacidades necesarios para utilizar estas herramientas de manera efectiva.
+
+La brecha digital puede analizarse mediante tres dimensiones principales: el acceso a la tecnología, las habilidades necesarias para utilizarla y los beneficios económicos y sociales derivados de su aprovechamiento.
+
+En Ecuador, las diferencias territoriales relacionadas con la infraestructura tecnológica, los niveles de educación, los ingresos y las condiciones de ruralidad pueden generar distintos niveles de analfabetismo digital entre provincias.
+
+Por consiguiente, la reducción de la brecha digital no depende exclusivamente de ampliar la cobertura de internet, sino también de fortalecer las capacidades de la población para utilizar las tecnologías y aprovechar las oportunidades que estas generan.
+
+## 4.5. Teoría de la segmentación del mercado laboral
+
+La teoría de la segmentación del mercado laboral plantea que el mercado de trabajo no funciona como un espacio homogéneo, sino que se encuentra dividido en segmentos con diferentes condiciones de remuneración, estabilidad y oportunidades de desarrollo profesional.
+
+El segmento primario se caracteriza generalmente por ofrecer mayores ingresos, estabilidad laboral y mejores posibilidades de crecimiento profesional. Por el contrario, el segmento secundario suele presentar menores remuneraciones, inestabilidad y oportunidades limitadas de desarrollo.
+
+Las diferencias educativas, tecnológicas y socioeconómicas pueden influir en las posibilidades que tienen los trabajadores de acceder a estos segmentos. En particular, las limitaciones digitales podrían restringir el acceso a ocupaciones que requieren conocimientos tecnológicos y favorecer la concentración de determinados grupos en actividades de menor productividad.
+
+En consecuencia, el analfabetismo digital puede constituir uno de los factores asociados con las desigualdades laborales. No obstante, la segmentación también responde a las características de la estructura productiva, las instituciones laborales y las condiciones económicas de cada territorio.
+
+Las categorías de empleo utilizadas por el INEC no equivalen directamente a los segmentos primario y secundario, aunque esta teoría proporciona un fundamento para interpretar las diferencias en las oportunidades laborales.
+
+## 4.6. Datos de panel como estrategia de análisis econométrico
+
+Los modelos de datos de panel permiten analizar información correspondiente a diferentes unidades de observación durante varios períodos. Esta metodología combina las dimensiones transversal y temporal, facilitando el estudio de las diferencias entre territorios y de la evolución de las variables a lo largo del tiempo.
+
+En esta investigación, las unidades de observación corresponden a las 24 provincias del Ecuador, mientras que la dimensión temporal comprende los años 2016, 2017, 2018, 2019, 2020, 2022, 2023 y 2024.
+
+La estructura propuesta contempla un máximo de 192 observaciones provinciales, obtenidas mediante la combinación de las 24 provincias y los ocho años de estudio.
+
+El modelo econométrico general puede expresarse mediante:
+
+$$
+EEA_{it}=\beta_0+\beta_1AD_{it}+\boldsymbol{\gamma}'\mathbf{X}_{it}+\mu_i+\lambda_t+\varepsilon_{it}
+$$
+
+Donde:
+
+- $EEA_{it}$: tasa de exclusión del empleo adecuado.
+- $AD_{it}$: tasa de analfabetismo digital.
+- $\mathbf{X}_{it}$: conjunto de variables de control.
+- $\beta_0$: constante del modelo.
+- $\beta_1$: coeficiente asociado al analfabetismo digital.
+- $\boldsymbol{\gamma}$: vector de coeficientes de las variables de control.
+- $\mu_i$: efecto específico de cada provincia.
+- $\lambda_t$: efecto temporal.
+- $\varepsilon_{it}$: término de error.
+
+Desde una perspectiva teórica, se espera que el coeficiente asociado al analfabetismo digital presente un signo positivo, lo que indicaría que mayores tasas de analfabetismo digital se encuentran asociadas con mayores niveles de exclusión del empleo adecuado.
+
+La validez de esta relación dependerá de la calidad de los datos, la especificación econométrica y los resultados obtenidos durante la investigación.
+
+## 4.7. Efectos fijos y efectos aleatorios
+
+Los modelos de efectos fijos permiten controlar características particulares de cada provincia que permanecen constantes durante el período analizado, como determinadas condiciones geográficas, históricas e institucionales.
+
+Asimismo, la incorporación de efectos fijos temporales permite controlar acontecimientos comunes que afectan a las provincias durante un mismo año, como las crisis económicas, las modificaciones de políticas públicas y otros acontecimientos de alcance nacional.
+
+Por su parte, los modelos de efectos aleatorios consideran que las diferencias no observadas entre las provincias pueden representarse mediante un componente aleatorio. Su aplicación requiere que dichos efectos individuales no se encuentren correlacionados con las variables explicativas del modelo.
+
+La elección entre ambas especificaciones dependerá de los supuestos econométricos, las características de la información y los resultados de las pruebas de especificación correspondientes.
+
+Sin embargo, la utilización de estos modelos no elimina automáticamente los problemas de endogeneidad, causalidad inversa u omisión de variables relevantes. Por esta razón, la interpretación de los resultados deberá considerar las limitaciones de la estrategia empírica.
+
+## 4.8. Relación teórica con la investigación
+
+Los fundamentos expuestos permiten establecer que el analfabetismo digital puede constituir una limitación para el desarrollo del capital humano, la incorporación de conocimientos tecnológicos y el acceso a mejores oportunidades laborales.
+
+La teoría del capital humano explica la importancia de las habilidades y conocimientos en la productividad de los trabajadores, mientras que la teoría de la brecha digital permite comprender las desigualdades existentes en el acceso y aprovechamiento de las tecnologías. Por su parte, la teoría de la segmentación del mercado laboral contribuye a explicar las diferencias en las condiciones de empleo.
+
+En este sentido, se plantea que las provincias con mayores niveles de analfabetismo digital podrían presentar mayores tasas de exclusión del empleo adecuado, considerando las diferencias educativas, económicas, productivas y territoriales.
+
+La utilización de modelos de datos de panel permitirá examinar esta relación en las 24 provincias del Ecuador durante el período 2016-2024, excluyendo 2021, e identificar patrones asociados con las desigualdades digitales y laborales.
+
+La evidencia obtenida permitirá determinar si existe una relación estadísticamente significativa entre ambas variables. No obstante, debido al carácter agregado de la información provincial y a las limitaciones de identificación econométrica, los resultados no deberán interpretarse automáticamente como una relación causal ni trasladarse directamente al comportamiento individual de los trabajadores.

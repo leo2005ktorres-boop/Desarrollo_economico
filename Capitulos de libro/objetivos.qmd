@@ -1,0 +1,25 @@
+---
+title: "Objetivos"
+---
+
+# 3. Objetivos
+
+## 3.1. Objetivo general
+
+Analizar la relación entre el analfabetismo digital y la exclusión del empleo adecuado en Ecuador durante el período 2016-2024, mediante información estadística de las 24 provincias del país y la aplicación de modelos econométricos de datos de panel, con el propósito de identificar la asociación entre las desigualdades digitales y las condiciones laborales de la población.
+
+## 3.2. Objetivos específicos
+
+1.  Identificar y documentar las fuentes oficiales de información del Instituto Nacional de Estadística y Censos (INEC), considerando su cobertura geográfica, periodicidad, metodología y disponibilidad de variables relacionadas con el analfabetismo digital y el empleo adecuado.
+
+2.  Construir una base de datos de panel para las 24 provincias del Ecuador durante el período 2016-2024, excluyendo el año 2021, mediante la recopilación, depuración y armonización de la información estadística disponible.
+
+3.  Calcular las tasas provinciales de analfabetismo digital y exclusión del empleo adecuado, utilizando los factores de expansión correspondientes y considerando la comparabilidad metodológica de los indicadores entre los años de estudio.
+
+4.  Identificar e incorporar variables de control socioeconómicas, educativas y territoriales que permitan considerar otros factores asociados con las condiciones laborales de la población ecuatoriana.
+
+5.  Examinar la evolución temporal y la distribución territorial del analfabetismo digital y la exclusión del empleo adecuado, identificando diferencias y patrones entre las provincias del Ecuador.
+
+6.  Estimar modelos econométricos de datos de panel, considerando las especificaciones de efectos fijos y efectos aleatorios, para determinar la dirección, magnitud y significancia estadística de la relación entre el analfabetismo digital y la exclusión del empleo adecuado.
+
+7.  Evaluar la robustez de los resultados mediante pruebas de especificación, diagnóstico econométrico y modelos alternativos, con el propósito de determinar el alcance y las limitaciones de la evidencia obtenida.

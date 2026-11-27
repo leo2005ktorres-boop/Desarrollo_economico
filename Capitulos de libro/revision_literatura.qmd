@@ -1,0 +1,77 @@
+---
+title: "Revisión de literatura"
+---
+
+# 2. Revisión de literatura
+
+## 2.1. Fundamentos del analfabetismo digital y la exclusión laboral
+
+El analfabetismo digital constituye una problemática relevante dentro de la economía laboral y del desarrollo económico, debido a que las limitaciones en el acceso y utilización de las tecnologías de la información y la comunicación pueden restringir las oportunidades educativas, productivas y laborales de la población.
+
+Desde la perspectiva de la teoría del capital humano, Schultz (1961) y Becker (1964) plantean que la adquisición de conocimientos y habilidades contribuye al incremento de la productividad y al mejoramiento de las oportunidades laborales. En este contexto, las competencias digitales representan una dimensión del capital humano, debido a su creciente importancia en los procesos productivos y en la adaptación de los trabajadores a las transformaciones tecnológicas.
+
+Por su parte, Van Dijk (2005) sostiene que la brecha digital no se limita al acceso físico a las tecnologías, sino que también comprende las diferencias en las capacidades y oportunidades para utilizarlas. Estas desigualdades pueden generar ventajas o desventajas económicas entre individuos y territorios.
+
+La literatura económica plantea que la incorporación de tecnologías digitales puede favorecer la productividad y facilitar el acceso a nuevas oportunidades laborales. Sin embargo, estos beneficios no se distribuyen necesariamente de manera uniforme, debido a las diferencias educativas, socioeconómicas y territoriales existentes en la población.
+
+## 2.2. Evidencia empírica internacional
+
+Hjort y Poulsen (2019), en su investigación sobre la llegada del internet de alta velocidad y el empleo en África, utilizaron información de doce países y una estrategia econométrica de diferencias en diferencias. Sus resultados muestran que la expansión de la conectividad estuvo relacionada con incrementos en las tasas de empleo, incluso entre trabajadores con menores niveles educativos. Asimismo, identificaron mejoras en la productividad empresarial, la creación de empresas y los ingresos. Este antecedente evidencia la importancia de la infraestructura tecnológica para el desarrollo de los mercados laborales.
+
+Los resultados de esta investigación permiten comprender cómo el acceso a internet puede modificar las oportunidades económicas de la población. No obstante, disponer de conectividad no garantiza necesariamente que las personas cuenten con las habilidades requeridas para acceder a empleos adecuados.
+
+Por su parte, la Organización para la Cooperación y el Desarrollo Económicos (OCDE et al., 2026), mediante el informe Perspectivas económicas de América Latina 2026, identifica importantes diferencias en el acceso a las tecnologías y en el desarrollo de competencias digitales. El informe señala que aproximadamente el 45 % de la población de América Latina y el Caribe posee habilidades digitales básicas, mientras que el 22 % dispone de habilidades intermedias y el 14 % de habilidades avanzadas.
+
+Estas diferencias pueden limitar la capacidad de los trabajadores y las empresas para incorporar nuevas tecnologías, mejorar la productividad y aprovechar las oportunidades económicas derivadas de la transformación digital.
+
+Asimismo, las investigaciones sobre transformación tecnológica y mercado laboral destacan que los beneficios de la digitalización dependen de la estructura productiva, la formación educativa y las condiciones de acceso a las tecnologías. Por tanto, la expansión tecnológica podría generar oportunidades laborales para determinados grupos, mientras que otros podrían enfrentar mayores dificultades de adaptación.
+
+En conjunto, los antecedentes internacionales muestran que el acceso a las tecnologías y el desarrollo de competencias digitales constituyen factores relevantes para comprender las diferencias en las oportunidades laborales. Sin embargo, los resultados obtenidos en otros países no permiten anticipar directamente la magnitud de la relación entre el analfabetismo digital y la exclusión del empleo adecuado en Ecuador.
+
+## 2.3. Antecedentes del analfabetismo digital en Ecuador
+
+En Ecuador, el Instituto Nacional de Estadística y Censos (INEC) genera información relacionada con el acceso y uso de las tecnologías de la información y la comunicación mediante diferentes operaciones estadísticas.
+
+De acuerdo con el INEC (2024), se considera analfabeta digital a una persona de 15 a 49 años que cumple simultáneamente tres condiciones: no tener un teléfono celular activado, no haber utilizado una computadora durante los últimos doce meses y no haber utilizado internet durante el mismo período.
+
+Las estadísticas oficiales muestran una reducción del analfabetismo digital en Ecuador durante los últimos años. En 2016, la tasa nacional se ubicó en 11,5 %, mientras que en 2020 alcanzó el 10,2 % y en 2024 disminuyó al 5,4 %.
+
+Sin embargo, la evolución de este indicador presenta diferencias importantes entre las áreas urbanas y rurales. En 2024, el analfabetismo digital alcanzó el 1,9 % en el área urbana y el 14,1 % en el área rural, lo que representa una diferencia de 12,2 puntos porcentuales.
+
+Estas desigualdades evidencian que los avances nacionales en materia de digitalización no necesariamente se distribuyen de manera homogénea entre los diferentes territorios del país.
+
+Asimismo, las condiciones del mercado laboral ecuatoriano se encuentran influenciadas por factores como el nivel educativo, la estructura productiva, la localización geográfica y las oportunidades de empleo. Por consiguiente, no es adecuado atribuir automáticamente las diferencias en las tasas de empleo adecuado a las limitaciones digitales de la población.
+
+La identificación de la relación entre ambas variables requiere considerar información estadística desagregada y controlar otros factores socioeconómicos que puedan influir simultáneamente sobre el analfabetismo digital y las condiciones laborales.
+
+## 2.4. Evidencia estadística y antecedentes nacionales
+
+El Instituto Nacional de Estadística y Censos (INEC), mediante la Encuesta Nacional de Empleo, Desempleo y Subempleo (ENEMDU) y las encuestas multipropósito, proporciona información que permite estudiar diferentes dimensiones del bienestar de la población ecuatoriana, entre ellas las condiciones laborales y el acceso a las tecnologías.
+
+La información sobre tecnologías de la información y la comunicación correspondiente a los años 2016 y 2017 proviene de la ENEMDU, mientras que los datos de 2018, 2019 y 2020 corresponden a las encuestas multipropósito. Por su parte, la información de 2022, 2023 y 2024 procede nuevamente de la ENEMDU, según la documentación estadística publicada por el INEC (2024).
+
+Estos antecedentes resultan relevantes porque permiten construir indicadores provinciales de analfabetismo digital durante diferentes períodos. Sin embargo, los cambios en las operaciones estadísticas, los cuestionarios y las metodologías de recolección requieren una revisión de la comparabilidad de la información.
+
+Por otra parte, los indicadores laborales del INEC permiten identificar diferentes categorías de empleo, considerando las condiciones de ingresos, horas de trabajo y participación en el mercado laboral.
+
+La presente investigación propone utilizar esta información para calcular la proporción de la población económicamente activa que no pertenece a la categoría de empleo adecuado, como una aproximación operativa a la exclusión del empleo adecuado.
+
+Las estadísticas nacionales sobre analfabetismo digital y empleo constituyen antecedentes relevantes para caracterizar ambas problemáticas. No obstante, su análisis por separado no permite establecer directamente la dirección, magnitud o significancia estadística de la relación existente entre ellas.
+
+Por esta razón, resulta pertinente integrar la información digital y laboral mediante una estructura de datos de panel que permita considerar las diferencias entre las provincias y los cambios experimentados a lo largo del tiempo.
+
+## 2.5. Vacío de investigación y contribución del estudio
+
+La revisión de literatura evidencia que existe una discusión internacional sobre la relación entre el desarrollo tecnológico, las competencias digitales, la productividad y las oportunidades laborales. Asimismo, en Ecuador se dispone de información estadística oficial que permite analizar la evolución del analfabetismo digital y las condiciones del mercado laboral.
+
+No obstante, los antecedentes revisados presentan diferencias en las variables de análisis, las unidades de observación y las estrategias metodológicas utilizadas. En particular, las investigaciones sobre acceso a internet, conectividad y empleo no permiten establecer directamente cómo se relaciona el analfabetismo digital, según la definición del INEC, con la exclusión del empleo adecuado en las provincias ecuatorianas.
+
+En este contexto, la presente investigación propone analizar la relación entre el analfabetismo digital y la exclusión del empleo adecuado en las 24 provincias del Ecuador durante el período 2016-2024, excluyendo el año 2021.
+
+Su contribución consiste en integrar información estadística oficial mediante la construcción de una base de datos de panel con una cobertura potencial de 192 observaciones provinciales, considerando ocho períodos de análisis.
+
+Para ello, se plantea estimar modelos econométricos de datos de panel mediante especificaciones de efectos fijos y efectos aleatorios, incorporando variables de control que permitan considerar las diferencias socioeconómicas, educativas y productivas entre las provincias.
+
+La investigación busca aportar evidencia empírica que contribuya a comprender la relación entre las desigualdades digitales y las oportunidades de acceso al empleo adecuado, así como generar información que pueda orientar el diseño de políticas públicas relacionadas con la inclusión digital y laboral.
+
+La validez de los resultados dependerá de la calidad y comparabilidad de los datos, de la correcta construcción de los indicadores y del cumplimiento de los supuestos econométricos. En ausencia de una estrategia de identificación causal, las conclusiones se limitarán a la evidencia descriptiva y asociativa que pueda respaldarse empíricamente.

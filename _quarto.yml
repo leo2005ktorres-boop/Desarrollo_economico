@@ -1,5 +1,38 @@
-project:
-  title: "desarrollo_economico"
+file.exists("_quarto.yml")project:
+  type: book
+  output-dir: _book
 
-editor: visual
+book:
+  title: "Analfabetismo digital y exclusión del empleo adecuado en Ecuador"
+  subtitle: "Periodo 2016-2024"
+  author:
+    - "Freddy Torres"
+    - "Jose Vicente"
+  date: "2026"
+  chapters:
+    - index.qmd
+    - "Capitulos de libro/introduccion.qmd"
+    - "Capitulos de libro/revision_literatura.qmd"
+    - "Capitulos de libro/objetivos.qmd"
+    - "Capitulos de libro/marco_teorico.qmd"
+    - "Capitulos de libro/metodologia.qmd"
+    - "Capitulos de libro/resultados.qmd"
+    - "Capitulos de libro/discusion.qmd"
+    - "Capitulos de libro/conclusiones.qmd"
+    - references.qmd
 
+bibliography: references.bib
+csl: apa.csl
+
+lang: es
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    number-sections: true
+
+execute:
+  echo: false
+  warning: false
+  message: false
