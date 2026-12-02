@@ -5,3 +5,6 @@
 
 /.quarto/
 **/*.quarto_ipynb
+
+Datos/BASE_DE_PROYECTO/EMPLEO/*.zip
+Datos/BASE_DE_PROYECTO/EMPLEO/EXTRAIDAS/
